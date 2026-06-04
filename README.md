@@ -9,7 +9,7 @@
 ![Metodologia](https://img.shields.io/badge/metodologia-Spec--as--Code_%2B_SDD-blue)
 ![Portas](https://img.shields.io/badge/portas-6_ferramentas-success)
 
-**[O que é](#-o-que-é) · [Família Onion](#-família-onion) · [Por que importa](#-por-que-importa) · [Documentação](#-documentação) · [Contribuir](#-contribuir)**
+**[O que é](#-o-que-é) · [Contexto](#-arquitetura-de-contexto) · [Família Onion](#-família-onion) · [Por que importa](#-por-que-importa) · [Documentação](#-documentação) · [Contribuir](#-contribuir)**
 
 </div>
 
@@ -49,6 +49,21 @@ Quando o método vive em specs versionadas em Git e em disciplina de processo, *
 - Você **reexpressa** o mesmo método no dialeto nativo de cada plataforma, em vez de reescrevê-lo.
 
 O argumento completo, em 6 pilares, está no **[spine metodológico](docs/onion-family/methodology-spine.md)**.
+
+## 🏛️ Arquitetura de contexto
+
+A especialidade do Onion é **transformar conhecimento bruto em contexto estruturado** — a estratégia que ele aplica em qualquer projeto, em qualquer porta. O conhecimento é separado em **três contextos peer** + uma **base de conhecimento reutilizável**, tudo em Markdown versionado no Git. É essa a matéria-prima que a IA lê para gerar e manter código com qualidade: o núcleo do **Spec-as-Code**.
+
+| Contexto | O que captura | Gerado por |
+|---|---|---|
+| 💼 **Negócio** · [`docs/business-context/`](docs/business-context/) | clientes, mercado, produto, estratégia e comunicação | `/docs:build-business-docs` |
+| ⚙️ **Técnica** · [`docs/technical-context/`](docs/technical-context/) | codebase, arquitetura (C4/ADR), decisões e workflows técnicos | `/docs:build-tech-docs` |
+| 🛡️ **Compliance** · [`docs/compliance-context/`](docs/compliance-context/) | frameworks regulatórios, segurança, continuidade e governança (ISO 27001/22301, SOC2, PMBOK) | `/docs:build-compliance-docs` |
+| 📚 **Knowledge Base** · [`docs/knowledge-base/`](docs/knowledge-base/) | conceitos, frameworks, padrões e ferramentas reutilizáveis entre projetos | `/meta:create-knowledge-base` |
+
+> Os três contextos alimentam a hierarquia de specs (**L0 meta-specs → L1 domínio → L2 feature → L3 task**); a Knowledge Base é a camada de referência que sustenta a autoria deles. **As specs são a fonte de verdade; o código é a saída gerada.**
+
+Aprofunde: **[Spec-as-Code Strategy](docs/knowledge-base/concepts/spec-as-code-strategy.md)** · **[Spec-Driven Development](docs/knowledge-base/concepts/spec-driven-development.md)** · **[Spine metodológico](docs/onion-family/methodology-spine.md)**.
 
 ## 📚 Documentação
 
