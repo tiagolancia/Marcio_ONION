@@ -1,14 +1,41 @@
-# Onion
+# Onion — o hub da família
 
-**Um jeito de organizar produto, engenharia e governança no mesmo ritmo: menos ruído, mais clareza e entregas previsíveis.**
+**Uma metodologia, seis ferramentas: a prova de que Spec-as-Code + SDD funcionam em qualquer IDE ou modelo de IA.**
 
 ---
 
 ## O que é
 
-O Onion é um **framework template em `.claude/`** que se instala em qualquer projeto — novo, legado ou regulado — para orquestrar o ciclo completo de desenvolvimento com Claude Code. Separa **decisão de negócio**, **execução técnica** e **governança/compliance** em contextos distintos, conectados por fluxos e padrões repetíveis. Comandos, agentes especializados e documentação passam a conversar entre si em vez de competir por atenção no chat ou em arquivos soltos.
+Este é o **repositório-meta (hub) da família Onion**. Ele conta a história das **6 portas** do Onion — uma para cada ferramenta de IA em que a metodologia foi implementada (Claude Code, Cursor, Antigravity, Zed, Codex, Copilot) — e demonstra, com evidência citável, que a disciplina **Spec-as-Code + Spec-Driven Development** atravessa qualquer plataforma.
 
-O Onion **não é produto npm**, **não é distribuído publicamente** e **não tem CLI standalone**. Plataforma única: Claude Code.
+O Onion organiza **decisão de negócio**, **execução técnica** e **governança/compliance** em contextos distintos (três dimensões peer), conectados por workflows faseados retomáveis. A tese central deste hub: **a ferramenta é o veículo de entrega, não a metodologia** — trocar de IDE muda *como você invoca*, nunca *a disciplina*.
+
+> O hub é **independente das portas**. Ele mantém um `.claude/` operacional, mas apenas como **tooling do próprio hub** (para gerar e manter esta documentação com Claude Code) — não como "o Onion do Claude". A porta Claude vive em [onion-claude](https://github.com/marciocar/onion-claude).
+
+O Onion **não é produto npm**, **não é distribuído publicamente** e **não tem CLI standalone**.
+
+---
+
+## A família Onion
+
+A mesma metodologia, 6 ferramentas, 6 primitivos nativos:
+
+| Porta | Plataforma | Diretório nativo | Repositório |
+|---|---|---|---|
+| 🟠 claude | Claude Code | `.claude/` | [onion-claude](https://github.com/marciocar/onion-claude) |
+| 🔵 cursor | Cursor 3.6+ | `.cursor/` | [onion-cursor](https://github.com/marciocar/onion-cursor) |
+| 🟣 antigravity | Google Antigravity | `.agents/` | [onion-antigravity](https://github.com/marciocar/onion-antigravity) |
+| ⚡ zed | Zed | `.agents/` + `.zed/` | [onion-zed](https://github.com/marciocar/onion-zed) |
+| 🟢 codex | OpenAI Codex | `.codex/` + `.agents/` | [onion-codex](https://github.com/marciocar/onion-codex) |
+| 🐙 copilot | GitHub Copilot + VS Code | `.github/` | [onion-copilot](https://github.com/marciocar/onion-copilot) |
+
+➡️ **A história completa, a matriz de equivalência e os case studies estão em [docs/onion-family/](docs/onion-family/index.md).**
+
+---
+
+## Por que isto importa
+
+Quando o método vive em specs versionadas em Git e em disciplina de processo, **a ferramenta vira intercambiável**. Sem lock-in de IDE ou de modelo; o jeito de trabalhar não morre quando a ferramenta muda. Você reexpressa o mesmo método no dialeto nativo de cada plataforma — não reescreve a metodologia. Ver o argumento completo em [methodology-spine.md](docs/onion-family/methodology-spine.md).
 
 ---
 
@@ -41,10 +68,12 @@ O Onion **não é produto npm**, **não é distribuído publicamente** e **não 
 
 ## Próximo passo
 
-Explore a documentação do projeto:
+Comece pela história da família:
 
+- **[🌐 Família Onion](docs/onion-family/index.md)** — o portal: constelação, matriz de equivalência e case studies das 6 portas.
+- **[Matriz de primitivos](docs/onion-family/primitive-mapping-matrix.md)** — a prova lado a lado.
 - **[Documentação geral](docs/)** — visão geral e materiais de apoio.
-- **[Guia Onion](docs/onion/)** — instalação, conceitos e referências operacionais.
+- **[Guia Onion](docs/onion/)** — conceitos e referências operacionais.
 
 Quer contribuir? Veja **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 

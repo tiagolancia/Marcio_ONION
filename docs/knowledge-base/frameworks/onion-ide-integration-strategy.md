@@ -1,7 +1,15 @@
+---
+status: superseded
+superseded-by: docs/onion-family/methodology-spine.md
+note: A visão multi-IDE deste documento (descoberta de um `.onion/` comum via symlinks/loader) foi concretizada por outro caminho — portas nativas por ferramenta. Ver a Família Onion.
+---
+
 # Sistema Onion - Estratégia de Integração com IDEs
 
+> **AVISO**: Documento **superado** (2026-06-04). A abordagem aqui descrita — um diretório `.onion/` único descoberto por symlinks ou loader — não foi adotada. A visão de "Onion em qualquer IDE" foi **realizada de outra forma**: cada ferramenta recebeu uma **porta nativa** (`.claude/`, `.cursor/`, `.agents/`, `.codex/`, `.github/`) que preserva a metodologia em seu primitivo nativo. Ver **[Família Onion → Spine Metodológico](../../onion-family/methodology-spine.md)** e a **[Matriz de Primitivos](../../onion-family/primitive-mapping-matrix.md)**. Mantido como registro histórico do pensamento de 2025-12-20.
+
 > **Versão**: 1.0.0 | **Última atualização**: 2025-12-20 | **Categoria**: Frameworks  
-> Como diferentes IDEs (Claude Code, Claude Code, Windsurf) descobrem e carregam recursos do `.onion/`
+> Como diferentes IDEs (Claude Code, Cursor, Windsurf) descobrem e carregam recursos do `.onion/`
 
 ---
 

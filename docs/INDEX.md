@@ -6,6 +6,17 @@ Bem-vindo ao índice central de documentação do projeto. Este documento serve 
 
 ---
 
+## 🌐 Família Onion (comece aqui)
+
+Este repositório é o **hub `onion`** — o repositório-meta que conta a história das **6 portas** do Onion (Claude Code, Cursor, Antigravity, Zed, Codex, Copilot) e prova que **Spec-as-Code + SDD são uma metodologia universal**, independente de ferramenta ou modelo.
+
+- **[🌐 Portal da Família Onion](onion-family/index.md)** — constelação, tese e navegação
+- **[Matriz de Equivalência de Primitivos](onion-family/primitive-mapping-matrix.md)** — a prova lado a lado (6 ferramentas × conceitos)
+- **[Spine Metodológico](onion-family/methodology-spine.md)** — por que a metodologia é universal (6 pilares)
+- **[Case Studies](onion-family/case-studies/)** — a história de cada porta
+
+---
+
 ## 🎯 Visão Geral
 
 Este projeto é o **Sistema Onion** — um framework de comandos `.claude/` para uso interno com:

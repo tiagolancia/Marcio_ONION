@@ -1,5 +1,7 @@
 # 🧅 Sistema Onion - Claude Code Rules
 
+> **Identidade deste repositório:** este é o **hub `onion`** — o repositório-meta da [família Onion](docs/onion-family/index.md), independente das 6 portas. Não é a porta `onion-claude` (essa vive em [github.com/marciocar/onion-claude](https://github.com/marciocar/onion-claude)). O `.claude/` abaixo é **tooling do próprio hub** (para manter a documentação com Claude Code), não o "produto Claude". As regras operacionais a seguir continuam valendo para o trabalho neste repo.
+
 ## 🎯 Contexto do Projeto
 
 Este é o **Sistema Onion** — um **framework template em `.claude/`** projetado para ser instalado e aplicado em qualquer projeto (novo, legado ou regulado) para orquestrar o ciclo completo de desenvolvimento com Claude Code.

@@ -6,7 +6,7 @@ abandoned-on: 2026-05-18
 
 # Sistema Onion - Visão Multi-Context Orchestrator
 
-> **AVISO**: Este documento descreve visões estratégicas abandonadas em 2026-05-18 (`.onion/`, CLI standalone, multi-IDE, plano v4.0 FASES 5-9). Mantido como registro histórico do pensamento de 2025-12-20. Para o estado atual do Onion, consultar a [Revisão Analítica de Maio/2026](../../analysis/onion-review-2026-05.md).
+> **AVISO**: Este documento descreve visões estratégicas abandonadas em 2026-05-18 (`.onion/`, CLI standalone, multi-IDE, plano v4.0 FASES 5-9). Mantido como registro histórico do pensamento de 2025-12-20. Para o estado atual do Onion, consultar a [Revisão Analítica de Maio/2026](../../analysis/onion-review-2026-05.md). A aspiração multi-IDE foi posteriormente concretizada via **portas nativas por ferramenta** — ver **[Família Onion](../../onion-family/index.md)**.
 
 > **Versão**: 1.0.0 | **Última atualização**: 2025-12-20 | **Categoria**: Frameworks  
 > Reavaliação do Sistema Onion como orquestrador multi-contexto para ambientes monorepo colaborativos
